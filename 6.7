@@ -1,0 +1,25 @@
+// initial data
+const friend = "BRUTUS"
+const shiftValue = 3;
+
+// Step 1
+const alphabet = "abcdefghijklmnopqrstuvwxyz";
+
+// Step 2
+let encryptedName = "";
+
+for (let i = 0; i < friend.length; i++)
+{
+  const currentLetter = friend[i];
+  const currentIndex = alphabet.indexOf(currentLetter.toLowerCase());
+  const newIndex = (currentIndex + shiftValue) % alphabet.length;
+  encryptedName += alphabet[newIndex].toUpperCase();
+}
+
+/* Question 1
+    Answer: Using a loop makes it easier to run the code because it is
+    automatic. It is also able to adapt to the code. 
+*/
+
+/* Question 2
+    Answer: The % makes sure that it is a constant encryption. 
